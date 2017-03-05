@@ -7,10 +7,10 @@
  - common
    - 共通のスタイル
  - pc
-   - _atomis.scss
+   - _atomic.scss
     - _molecular.scss
     - _organisms.scss
  - smp
-   - _atomis.scss
+   - _atomic.scss
     - _molecular.scss
     - _organisms.scss
