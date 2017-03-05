@@ -8,9 +8,9 @@
    - 共通のスタイル
  - pc
    - _atomis.scss
-   - _mokecules.scss
-   - _organisms.scss
+    - _mokecules.scss
+    - _organisms.scss
  - smp
    - _atomis.scss
-   - _mokecules.scss
-   - _organisms.scss
+    - _mokecules.scss
+    - _organisms.scss
