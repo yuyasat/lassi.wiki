@@ -23,7 +23,7 @@
     - _molecules.scss
     - _organisms.scss
     - fomrs
-     - _atoms.scss
+      - _atoms.scss
       - _molecules.scss
       - _organisms.scss
  - smp
@@ -31,6 +31,6 @@
     - _molecules.scss
     - _organisms.scss
     - fomrs
-     - _atoms.scss
+      - _atoms.scss
       - _molecules.scss
       - _organisms.scss
