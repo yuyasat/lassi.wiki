@@ -4,7 +4,6 @@
 - [atomic design](http://bradfrost.com/blog/post/atomic-web-design/) をベースとする
   - atoms : 最小要素のオブジェクト。 _atoms.scss ファイルに記入する。 css クラスの命名規則は `.a__*`
   - molecules : 複数の atom オブジェクトからなるモジュールのようなもの。 _molecules.scss ファイルに記入する。 css クラスの命名規則は`.mol__*`
-
 　- organisms : ページの大まかなレイアウトに関連する css を書く。 _organisms.scss ファイルに記入する。 css クラスの命名規則は `.org__*`
 
 ## その他注意点
