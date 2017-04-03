@@ -11,6 +11,7 @@
 - クラス名を付ける際に、複数単語をつなげて記入したい場合は `-` でつなげる。 `e.g. .mol__qa-pannel`
 - 構造的には atoms, molecules, organism と分解できるが、明らかにひとまとめに書いた方がわかりやすいものは、一つに書いてよいがコメントは書いておく。
 - pc, smp で css を分けるが、共通で使用できるもの ( `colors.scss` など ) は共通で利用する
+- form 周りのcssは量が多くなることが想定されるため、forms ディレクトリを設けて、その配下に `_atoms.scss, _molecules.scss, _organisms.scss` ファイルを配置する
 
 # css ファイル構成
 - styleshhets
