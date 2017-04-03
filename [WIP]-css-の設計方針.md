@@ -1,9 +1,14 @@
-# 考え方
+# css 設計の考え方
+
+## atomic design
 - [atomic design](http://bradfrost.com/blog/post/atomic-web-design/) をベースとする
   - atoms : 最小要素のオブジェクト。 _atoms.scss ファイルに記入する。 css クラスの命名規則は `.a__*`
   - molecules : 複数の atom オブジェクトからなるモジュールのようなもの。 _molecules.scss ファイルに記入する。 css クラスの命名規則は `.mol__*`
 　- organisms : ページの大まかなレイアウトに関連する css を書く。 _organisms.scss ファイルに記入する。 css クラスの命名規則は `.org__*`
 
+## その他注意点
+- pc, smp で css を分けるが、共通で使用できるもの ( `colors.scss` など ) は共通で利用する
+- 上記の css は原則、いずれの場合もレイアウトが崩れないように整理して書くことを心がける。 css が崩れる可能性があると予期できる場合はコメントを書く。
 
 # css ファイル構成
 - styleshhets
